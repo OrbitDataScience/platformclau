@@ -1,0 +1,59 @@
+.shield-rule {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: var(--orbit-bg);
+  border-radius: 8px;
+  border: 1px solid var(--orbit-border);
+}
+
+.shield-rule-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.shield-rule-toggle {
+  width: 36px;
+  height: 20px;
+  border-radius: 10px;
+  position: relative;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.shield-rule-toggle.on {
+  background: var(--orbit-success);
+}
+
+.shield-rule-toggle.off {
+  background: var(--orbit-border);
+}
+
+.shield-rule-toggle::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: white;
+  border-radius: 50%;
+  top: 3px;
+  transition: left 0.2s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.shield-rule-toggle.on::after { left: 18px; }
+.shield-rule-toggle.off::after { left: 3px; }
+
+.shield-rule-name {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--orbit-dark);
+}
+
+.shield-rule-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

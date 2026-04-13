@@ -1,0 +1,116 @@
+.personas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.persona-card {
+  background: white;
+  border: 1.5px solid var(--orbit-border);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  transition: all var(--transition);
+  box-shadow: var(--shadow);
+}
+
+.persona-card:hover {
+  border-color: var(--persona-color, var(--orbit-blue));
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.persona-card.selected {
+  border-color: var(--persona-color, var(--orbit-blue));
+  background: color-mix(in srgb, var(--persona-color, var(--orbit-blue)) 4%, white);
+}
+
+.persona-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.persona-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.persona-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--orbit-black);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.persona-segment {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-top: 2px;
+}
+
+.persona-users {
+  font-size: 11px;
+  color: var(--orbit-gray);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.persona-conv {
+  font-size: 18px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* Detail panel */
+.persona-detail {
+  animation: slideUp 0.2s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.detail-item {
+  background: var(--orbit-bg);
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid var(--orbit-border);
+}
+
+.detail-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--orbit-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-bottom: 4px;
+}
+
+.detail-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--orbit-black);
+}
+
+.persona-tag {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
