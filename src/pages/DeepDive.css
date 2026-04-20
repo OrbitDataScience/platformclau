@@ -1,0 +1,43 @@
+.cohort-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 3px;
+  font-size: 13px;
+}
+
+.cohort-table th {
+  padding: 8px 12px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--orbit-gray);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: transparent;
+}
+
+.cohort-table th:first-child {
+  text-align: left;
+}
+
+.cohort-cell {
+  padding: 10px 14px;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: background 0.3s;
+}
+
+.cohort-empty {
+  background: var(--orbit-bg);
+  color: var(--orbit-gray-light);
+}
+
+.cohort-label {
+  padding: 8px 12px;
+  font-weight: 700;
+  color: var(--orbit-dark);
+  font-size: 13px;
+  white-space: nowrap;
+}

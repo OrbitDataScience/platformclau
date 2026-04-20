@@ -1,0 +1,75 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --orbit-blue: #1878BD;
+  --orbit-blue-dark: #115A91;
+  --orbit-blue-light: #2A9FE8;
+  --orbit-blue-pale: #E8F4FD;
+  --orbit-black: #1A1A1A;
+  --orbit-dark: #2C2C2C;
+  --orbit-gray: #6B7280;
+  --orbit-gray-light: #9CA3AF;
+  --orbit-border: #E5E7EB;
+  --orbit-bg: #F4F6FA;
+  --orbit-white: #FFFFFF;
+  --orbit-success: #10B981;
+  --orbit-warning: #F59E0B;
+  --orbit-danger: #EF4444;
+  --sidebar-width: 260px;
+  --header-height: 64px;
+  --radius: 10px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 4px 12px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.10), 0 1px 4px rgba(0,0,0,0.06);
+  --shadow-lg: 0 10px 40px rgba(0,0,0,0.12), 0 2px 8px rgba(0,0,0,0.06);
+  --transition: 0.2s ease;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--orbit-bg);
+  color: var(--orbit-black);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--orbit-border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--orbit-gray-light);
+}
